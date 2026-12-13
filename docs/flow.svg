@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="820" viewBox="0 0 1320 820" role="img" aria-labelledby="title desc">
+<title id="title">DG4062 信号发生器控制流程图</title>
+<desc id="desc">RIGOL DG4062 · 双通道 USB 远程控制。从仪器连接到数据读取和操作读回。脚本可复用 VISA 驱动，读取双通道状态并执行联调步骤。</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1">
+    <stop stop-color="#182c40"/>
+    <stop offset="1" stop-color="#0c1728"/>
+  </linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M0 30 V0 H30" fill="none" stroke="#7894a4" stroke-opacity=".11"/>
+  </pattern>
+  <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+    <path d="M0 0 L6 3 L0 6 Z" fill="#ffc879"/>
+  </marker>
+  <marker id="arrow-return" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+    <path d="M0 0 L6 3 L0 6 Z" fill="#8ea2b6"/>
+  </marker>
+</defs>
+<rect width="1320" height="820" rx="22" fill="url(#background)"/>
+<rect x="1018" y="30" width="246" height="109" rx="12" fill="url(#grid)"/>
+<path d="M1047 106 H1081 V54 H1119 V106 H1157 V54 H1195 V106 H1233 V54 H1261" fill="none" stroke="#ffc879" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <text x="56" y="81" font-size="43" font-weight="750" fill="#f4fbff">DG4062 信号发生器控制</text>
+  <text x="57" y="123" font-size="22" font-weight="400" fill="#bdcddd">RIGOL DG4062 · 双通道 USB 远程控制</text>
+  <rect x="56" y="174" width="354" height="152" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="80" y="223" font-size="27" font-weight="700" fill="#f2fafc">信号发生器</text>
+<text x="80" y="259" font-size="20" font-weight="400" fill="#c8d7e1">波形配置与 CH1 / CH2 输出</text>
+<text x="80" y="292" font-size="19" font-weight="620" fill="#ffc879">RIGOL DG4062</text>
+<rect x="483" y="174" width="354" height="152" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="507" y="223" font-size="27" font-weight="700" fill="#f2fafc">USB DEVICE</text>
+<text x="507" y="259" font-size="20" font-weight="400" fill="#c8d7e1">USB 数据线 · USBTMC</text>
+<text x="507" y="292" font-size="19" font-weight="620" fill="#ffc879">仪器 USB Dev 设为 PC</text>
+<rect x="910" y="174" width="354" height="152" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="934" y="223" font-size="27" font-weight="700" fill="#f2fafc">Windows 控制工具</text>
+<text x="934" y="259" font-size="20" font-weight="400" fill="#c8d7e1">NI-VISA · SCPI 会话</text>
+<text x="934" y="292" font-size="19" font-weight="620" fill="#ffc879">*IDN? 校验 DG4062</text>
+<path d="M423 240 H470" stroke="#ffc879" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M470 263 H423" stroke="#8ea2b6" stroke-width="2" marker-end="url(#arrow-return)"/>
+<path d="M850 240 H897" stroke="#ffc879" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M897 263 H850" stroke="#8ea2b6" stroke-width="2" marker-end="url(#arrow-return)"/>
+  <rect x="56" y="370" width="600" height="336" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="82" y="414" font-size="29" font-weight="700" fill="#ffc879">设备识别与状态读取</text>
+<path d="M95 463 V650" fill="none" stroke="#ffc879" stroke-opacity=".42" stroke-width="2"/>
+<circle cx="95" cy="468" r="8" fill="#162739" stroke="#ffc879" stroke-width="3"/>
+<text x="123" y="471" font-size="23" font-weight="650" fill="#f0f7f8">查找 USB 仪器</text>
+<text x="123" y="501" font-size="20" font-weight="400" fill="#c8d7e1">枚举匹配的 USB VISA 资源</text>
+<circle cx="95" cy="557" r="8" fill="#162739" stroke="#ffc879" stroke-width="3"/>
+<text x="123" y="560" font-size="23" font-weight="650" fill="#f0f7f8">核对仪器型号</text>
+<text x="123" y="590" font-size="20" font-weight="400" fill="#c8d7e1">连接后校验 DG4062 身份</text>
+<circle cx="95" cy="646" r="8" fill="#162739" stroke="#ffc879" stroke-width="3"/>
+<text x="123" y="649" font-size="23" font-weight="650" fill="#f0f7f8">读取两路状态</text>
+<text x="123" y="679" font-size="20" font-weight="400" fill="#c8d7e1">同步参数、负载设定和输出状态</text>
+  <rect x="664" y="370" width="600" height="336" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="690" y="414" font-size="29" font-weight="700" fill="#ffc879">参数与输出控制</text>
+<path d="M703 463 V650" fill="none" stroke="#ffc879" stroke-opacity=".42" stroke-width="2"/>
+<circle cx="703" cy="468" r="8" fill="#162739" stroke="#ffc879" stroke-width="3"/>
+<text x="731" y="471" font-size="23" font-weight="650" fill="#f0f7f8">选择 CH1 或 CH2</text>
+<text x="731" y="501" font-size="20" font-weight="400" fill="#c8d7e1">编辑波形、频率、幅度或偏置</text>
+<circle cx="703" cy="557" r="8" fill="#162739" stroke="#ffc879" stroke-width="3"/>
+<text x="731" y="560" font-size="23" font-weight="650" fill="#f0f7f8">提交操作</text>
+<text x="731" y="590" font-size="20" font-weight="400" fill="#c8d7e1">参数写入与输出开关独立提交</text>
+<circle cx="703" cy="646" r="8" fill="#162739" stroke="#ffc879" stroke-width="3"/>
+<text x="731" y="649" font-size="23" font-weight="650" fill="#f0f7f8">读回确认</text>
+<text x="731" y="679" font-size="20" font-weight="400" fill="#c8d7e1">显示仪器采用的参数或开关状态</text>
+  <rect x="56" y="731" width="1208" height="55" rx="9" fill="#1b2f41" stroke="#334d61"/>
+  <text x="77" y="767" font-size="20" font-weight="650" fill="#ffc879">命令行与 Python</text>
+  <text x="290" y="767" font-size="19" font-weight="400" fill="#c8d7e1">脚本可复用 VISA 驱动，读取双通道状态并执行联调步骤。</text>
+</g>
+</svg>

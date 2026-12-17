@@ -2,7 +2,7 @@
 
 通过 USB 在 Windows 上控制 **RIGOL DG4062** 的 CH1、CH2。程序核验 DG4062 的型号，支持读回两路波形、频率、幅度、直流偏置、设定负载和输出状态。
 
-**[下载 Windows x64 便携包](https://github.com/scnlsjdnaonvwl/rigol-dg4062-control/releases/latest/download/DG4062Control-Windows-x64.zip)** · [版本与校验值](https://github.com/scnlsjdnaonvwl/rigol-dg4062-control/releases) · [博客介绍](https://scnlsjdnaonvwl.github.io/projects/rigol-dg4062-control.html)
+**[下载 Windows x64 便携包](https://github.com/yancheng-wen/rigol-dg4062-control/releases/latest/download/DG4062Control-Windows-x64.zip)** · [版本与校验值](https://github.com/yancheng-wen/rigol-dg4062-control/releases) · [博客介绍](https://yancheng-wen.github.io/projects/rigol-dg4062-control.html)
 
 解压完整 ZIP，双击其中的 **DG4062Control.exe**。便携包自带 Python 和 Qt 运行组件，连接仪器还需要另行安装系统兼容的 **64 位 NI-VISA**，并安装 USB 仪器支持。
 
@@ -43,7 +43,7 @@ python dg4062_cli.py scan
 python dg4062_cli.py status
 ~~~
 
-存在多台设备时，将 **scan** 返回的资源字符串作为 **--resource** 的值，放在操作名之前。Python 可导入 **rigol_usb.connect_generator**，在一个会话里读取两路状态、设置指定通道并检查输出读回。可把输出接到示波器，并用 [SIGLENT 示波器工作台](https://github.com/scnlsjdnaonvwl/siglent-scope-workbench) 读取波形完成联调。
+存在多台设备时，将 **scan** 返回的资源字符串作为 **--resource** 的值，放在操作名之前。Python 可导入 **rigol_usb.connect_generator**，在一个会话里读取两路状态、设置指定通道并检查输出读回。可把输出接到示波器，并用 [SIGLENT 示波器工作台](https://github.com/yancheng-wen/siglent-scope-workbench) 读取波形完成联调。
 
 ## 构建与许可
 

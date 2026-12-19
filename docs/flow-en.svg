@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="820" viewBox="0 0 1320 820" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">DG4062 Signal Generator Control Flow Diagram</title>
+<desc id="desc">RIGOL DG4062 · Dual-channel USB remote control. Allows connection to the instrument for data reading and operation. The script can reuse the VISA driver to read dual-channel status and perform integration steps.</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1">
+    <stop stop-color="#e9f1fa"/>
+    <stop offset="1" stop-color="#f5f8fc"/>
+  </linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M0 30 V0 H30" fill="none" stroke="#7894a4" stroke-opacity=".11"/>
+  </pattern>
+  <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+    <path d="M0 0 L6 3 L0 6 Z" fill="#a14f08"/>
+  </marker>
+  <marker id="arrow-return" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+    <path d="M0 0 L6 3 L0 6 Z" fill="#354e68"/>
+  </marker>
+</defs>
+<rect width="1320" height="820" rx="22" fill="url(#background)"/>
+<rect x="1018" y="30" width="246" height="109" rx="12" fill="url(#grid)"/>
+<path d="M1047 106 H1081 V54 H1119 V106 H1157 V54 H1195 V106 H1233 V54 H1261" fill="none" stroke="#a14f08" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <text x="56" y="81" font-size="43" font-weight="750" fill="#112e49">DG4062 Generator Control</text>
+  <text x="57" y="123" font-size="22" font-weight="400" fill="#354e68">RIGOL DG4062 · Dual-channel control over USB</text>
+  <rect x="56" y="174" width="354" height="152" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="80" y="223" font-size="27" font-weight="700" fill="#112e49">Signal generator</text>
+<text x="80" y="259" font-size="20" font-weight="400" fill="#354e68">CH1 and CH2 waveforms</text>
+<text x="80" y="292" font-size="19" font-weight="620" fill="#a14f08">RIGOL DG4062</text>
+<rect x="483" y="174" width="354" height="152" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="507" y="223" font-size="27" font-weight="700" fill="#112e49">USB device</text>
+<text x="507" y="259" font-size="20" font-weight="400" fill="#354e68">USB data cable · USBTMC</text>
+<text x="507" y="292" font-size="19" font-weight="620" fill="#a14f08">Set USB Dev to PC</text>
+<rect x="910" y="174" width="354" height="152" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="934" y="223" font-size="27" font-weight="700" fill="#112e49">Windows app</text>
+<text x="934" y="259" font-size="20" font-weight="400" fill="#354e68">NI-VISA · SCPI session</text>
+<text x="934" y="292" font-size="19" font-weight="620" fill="#a14f08">Check DG4062 via *IDN?</text>
+<path d="M423 240 H470" stroke="#a14f08" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M470 263 H423" stroke="#354e68" stroke-width="2" marker-end="url(#arrow-return)"/>
+<path d="M850 240 H897" stroke="#a14f08" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M897 263 H850" stroke="#354e68" stroke-width="2" marker-end="url(#arrow-return)"/>
+  <rect x="56" y="370" width="600" height="336" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="82" y="414" font-size="29" font-weight="700" fill="#a14f08">Discovery and status</text>
+<path d="M95 463 V650" fill="none" stroke="#a14f08" stroke-opacity=".42" stroke-width="2"/>
+<circle cx="95" cy="468" r="8" fill="#ffffff" stroke="#a14f08" stroke-width="3"/>
+<text x="123" y="471" font-size="23" font-weight="650" fill="#112e49">Find USB instruments</text>
+<text x="123" y="501" font-size="20" font-weight="400" fill="#354e68">List matching USB VISA resources.</text>
+<circle cx="95" cy="557" r="8" fill="#ffffff" stroke="#a14f08" stroke-width="3"/>
+<text x="123" y="560" font-size="23" font-weight="650" fill="#112e49">Check the model</text>
+<text x="123" y="590" font-size="20" font-weight="400" fill="#354e68">Confirm the device is a DG4062.</text>
+<circle cx="95" cy="646" r="8" fill="#ffffff" stroke="#a14f08" stroke-width="3"/>
+<text x="123" y="649" font-size="23" font-weight="650" fill="#112e49">Read both channels</text>
+<text x="123" y="679" font-size="20" font-weight="400" fill="#354e68">Get settings, load and output state.</text>
+  <rect x="664" y="370" width="600" height="336" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="690" y="414" font-size="29" font-weight="700" fill="#a14f08">Waveform and output control</text>
+<path d="M703 463 V650" fill="none" stroke="#a14f08" stroke-opacity=".42" stroke-width="2"/>
+<circle cx="703" cy="468" r="8" fill="#ffffff" stroke="#a14f08" stroke-width="3"/>
+<text x="731" y="471" font-size="23" font-weight="650" fill="#112e49">Select CH1 or CH2</text>
+<text x="731" y="501" font-size="20" font-weight="400" fill="#354e68">Set waveform, frequency, amplitude or offset.</text>
+<circle cx="703" cy="557" r="8" fill="#ffffff" stroke="#a14f08" stroke-width="3"/>
+<text x="731" y="560" font-size="23" font-weight="650" fill="#112e49">Apply changes</text>
+<text x="731" y="590" font-size="20" font-weight="400" fill="#354e68">Set parameters and switch outputs separately.</text>
+<circle cx="703" cy="646" r="8" fill="#ffffff" stroke="#a14f08" stroke-width="3"/>
+<text x="731" y="649" font-size="23" font-weight="650" fill="#112e49">Verify by readback</text>
+<text x="731" y="679" font-size="20" font-weight="400" fill="#354e68">Show the settings reported by the instrument.</text>
+  <rect x="56" y="731" width="1208" height="55" rx="9" fill="#ffffff" stroke="#99b4ce"/>
+  <text x="77" y="767" font-size="20" font-weight="650" fill="#a14f08">CLI and Python</text>
+  <text x="290" y="767" font-size="19" font-weight="400" fill="#354e68">Scripts use the VISA driver to read both channels and run bench tests.</text>
+</g>
+</svg>
